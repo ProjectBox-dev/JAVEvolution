@@ -29,12 +29,14 @@ internet — everything is simulated and rendered locally.
 
 ## Quick start
 
-1. Run `Releases\JAVEvolution\JAVEvolution.exe`.
-2. Open the **Creature Editor** and build a body: pick a tool, drag a part on the canvas, then use
+1. Download the latest portable build from
+   [GitHub Releases](https://github.com/ProjectBox-dev/JAVEvolution/releases) and unpack the archive.
+2. Run `JAVEvolution.exe`.
+3. Open the **Creature Editor** and build a body: pick a tool, drag a part on the canvas, then use
    the **Bone**, **Muscle** or **Hinge** tool to click two parts.
-3. Go to the **Evolution Lab**, choose a blueprint and a goal, and press **Start Training**.
-4. Watch the generations learn; progress is saved automatically.
-5. The best creatures appear in the **Hall of Fame** — open them in the editor or continue training
+4. Go to the **Evolution Lab**, choose a blueprint and a goal, and press **Start Training**.
+5. Watch the generations learn; progress is saved automatically.
+6. The best creatures appear in the **Hall of Fame** — open them in the editor or continue training
    with an already trained brain.
 
 On first launch a `Save` folder is created next to the `.exe`.
