@@ -1,0 +1,19 @@
+# build artefacts
+Repositories/build/
+Releases/
+
+# dev-run user data
+Save/
+
+# local-only files, not for publication
+_local/
+
+# local screenshots from the development process
+Repositories/build/screenshots/
+
+# OS metadata and logs
+desktop.ini
+Thumbs.db
+.DS_Store
+*.log
+hs_err_pid*
